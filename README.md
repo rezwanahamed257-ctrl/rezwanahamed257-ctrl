@@ -14,12 +14,13 @@
 
 ## About me
 
-I edit video and motion graphics for clients, and I write the code behind the scenes — a portfolio site, a library system, small tools that make the editing work faster.
+I edit video and motion graphics for clients, write the code behind the scenes, and set up Discord communities that people can actually use.
 
 - 🎬 Editing **short-form and client video** — the reel on my [portfolio](https://rezwanahamed257-ctrl.github.io/portfolio/) is the honest summary
+- 🎧 Setting up and running **Discord communities** — channel structure, roles, permissions, onboarding, moderation
 - 🔭 Building a **university library management system**: authentication, roles, book issuing, live availability
 - 🌱 Studying **computer science**, and working on backend fundamentals — databases, APIs, testing
-- 📍 Bangladesh · open to **freelance video work and internships**
+- 📍 Bangladesh · open to **freelance work and internships**
 
 ---
 
@@ -42,6 +43,11 @@ A single-page portfolio with a playable showreel, selected work, client reviews 
 
 `HTML` · `CSS` · `JavaScript` · `EmailJS` — [source](https://github.com/rezwanahamed257-ctrl/portfolio)
 
+### [Discord Server Blueprint](https://github.com/rezwanahamed257-ctrl/discord-server-blueprint)
+The structure I use to build a Discord community: channel map, role ladder, permission setup, onboarding and moderation — plus a welcome bot. The checklist I run before opening a server to invites.
+
+`Discord` · `Node.js` · `discord.js`
+
 ### [University Library Management System](https://github.com/rezwanahamed257-ctrl/university-library-management-system)
 An online library for students and staff: search the catalogue, borrow and return books, manage members, with role-based access and a captcha-protected login.
 
@@ -49,4 +55,4 @@ An online library for students and staff: search the catalogue, borrow and retur
 
 ---
 
-<p align="center"><em>Available for video projects and open to collaboration — my inbox is always open.</em></p>
+<p align="center"><em>Available for video projects, Discord builds and collaboration — my inbox is always open.</em></p>
